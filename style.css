@@ -50,17 +50,18 @@ header{
 }
 
 .my-button > * {
-  background-color: var(--light-green);
-  color: var(--teal);
+  background-color: var(--blue-light);
+  color: black;
   width: 125px;
   height: 62.5px;
   margin: 5px 10px;
   border: none;
-  outline: 2px solid var(--light-green);
+  outline: 2px solid var(--teal);
   outline-offset: 5px;
   cursor: pointer;
   font-size: 1.4rem;
   text-decoration: none;
+  font-weight: bold;
 }
 
 .butt{
