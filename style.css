@@ -419,7 +419,7 @@ header{
     resize: vertical;
 }
 
-#contact button{
+#send-it{
     font-size: 1.3rem;
     width: 150px;
     height: 40px;
@@ -431,7 +431,7 @@ header{
     cursor: pointer;
 }
 
-#contact button:hover{
+#send-it:hover{
     font-size: 1.3rem;
     width: 150px;
     height: 40px;
