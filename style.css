@@ -432,7 +432,14 @@ header{
 }
 
 #contact button:hover{
+    font-size: 1.3rem;
+    width: 150px;
+    height: 40px;
+    border: 2px solid var(--teal);
     background-color: var(--light-green);
+    border-radius: 10px;
+    align-self: center;
+    margin-top: 10px;
 }
 
 footer{
