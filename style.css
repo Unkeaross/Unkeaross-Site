@@ -452,3 +452,8 @@ footer p{
     margin: 5px;
     padding-top: 10px;
 }
+
+.legal{
+    display: block;
+    padding-left: 15px;
+}
