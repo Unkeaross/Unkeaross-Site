@@ -454,6 +454,6 @@ footer p{
 }
 
 .legal{
-    display: block;
+    display: inline-block;
     padding-left: 15px;
 }
