@@ -456,4 +456,6 @@ footer p{
 .legal{
     display: block;
     padding-left: 15px;
+    font-size: 1.2rem;
+    color: #551A8B;
 }
