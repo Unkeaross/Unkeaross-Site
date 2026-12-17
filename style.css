@@ -459,3 +459,8 @@ footer p{
     font-size: 1.2rem;
     color: #551A8B;
 }
+
+#privacy-info{
+    display: block;
+    margin-left: 0;
+}
