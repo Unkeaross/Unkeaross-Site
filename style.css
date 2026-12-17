@@ -463,5 +463,5 @@ footer p{
 #privacy-info{
     text-align: center;
     margin-top: 20px;
-    padding-bottom: 0;
+    padding-bottom: -20;
 }
